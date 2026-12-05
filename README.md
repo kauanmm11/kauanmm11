@@ -1,16 +1,27 @@
-## Hi there 👋
+# Olá! Eu sou Kauan Medeiros
 
-<!--
-**kauanmm11/kauanmm11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim
 
-Here are some ideas to get you started:
+Desenvolvedor em formação, focado em Python e Desenvolvimento Web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente, estou aprimorando minhas habilidades em desenvolvimento back-end, criação de APIs e desenvolvimento de aplicações utilizando Python e Flask.
+
+## Tecnologias
+
+- Python
+- Flask
+- Django
+- HTML
+- CSS
+- JavaScript
+- SQL / PostgreSQL
+- Git e GitHub
+
+## Projetos
+
+Estou voltando a programar, vou colocar projetos daqui a pouco
+
+## Contato
+
+- LinkedIn: in/kauan-medeiros-70b71024a
+- Email: kauanmm11@gmail.com
